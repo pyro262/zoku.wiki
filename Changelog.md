@@ -8,6 +8,11 @@ See the full [CHANGELOG.md in the main repository](https://github.com/pyro262/zo
 
 | Version | Highlights |
 |---------|-----------|
+| [v0.2.6](https://github.com/pyro262/zoku/releases/tag/v0.2.6) | `Ctrl+Shift+F7` theme cycle hotkey |
+| [v0.2.5](https://github.com/pyro262/zoku/releases/tag/v0.2.5) | Rolling focus watcher watchdog (fixes overlay stuck hidden after rapid alt+tab) |
+| [v0.2.4](https://github.com/pyro262/zoku/releases/tag/v0.2.4) | Widget edge snapping, confinement toggle, DPI/multi-monitor sizing fix |
+| [v0.2.3](https://github.com/pyro262/zoku/releases/tag/v0.2.3) | Version number in UI, overlay show/hide rework, Start with Windows fix |
+| [v0.2.2](https://github.com/pyro262/zoku/releases/tag/v0.2.2) | Fix focus watcher stall on startup auto-launch |
 | [v0.2.1](https://github.com/pyro262/zoku/releases/tag/v0.2.1) | Suspension history, theme renames, session recording bugfixes |
 | [v0.2.0](https://github.com/pyro262/zoku/releases/tag/v0.2.0) | 8 new widgets, auto-switch themes, consolidated panel background |
 | [v0.1.9](https://github.com/pyro262/zoku/releases/tag/v0.1.9) | Focus-aware auto-hide (Steam + Xbox/UWP) |

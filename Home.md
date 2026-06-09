@@ -17,4 +17,4 @@ Welcome to the Zoku documentation wiki.
 
 Zoku is a real-time telemetry overlay for Forza Horizon 6. It reads the game's UDP Data Out stream and displays live data in a transparent overlay directly over your game window. Sessions are auto-recorded and can be replayed in the built-in viewer.
 
-**Current version:** v0.2.1 · [Download latest release](https://github.com/pyro262/zoku/releases/latest)
+**Current version:** v0.2.6 · [Download latest release](https://github.com/pyro262/zoku/releases/latest)

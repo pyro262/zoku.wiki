@@ -16,13 +16,14 @@ Resolves to: `C:\Users\<YourName>\AppData\Roaming\Zoku\config.json`
 
 | Field | Type | Values | Description |
 |-------|------|--------|-------------|
-| `theme` | string | `"consolidated"` `"race"` `"hud"` | Active theme |
+| `theme` | string | `"default"` `"exterior"` `"interior"` | Active theme |
 | `widgetOpacity` | float | 0.0–1.0 | Widget background opacity |
 | `overlayScale` | float | 0.5–1.5 | Widget scale factor |
 | `startWithWindows` | bool | true/false | Launch Zoku at Windows login |
 | `autoSwitchTheme` | bool | true/false | Enable auto-switch on race start/end |
 | `freeRoamTheme` | string | (theme name) | Theme during free roam when auto-switch is on |
 | `raceTheme` | string | (theme name) | Theme during races when auto-switch is on |
+| `confineWidgets` | bool | true/false | Clamp widgets to screen bounds on drag release (default: true) |
 
 ---
 
@@ -33,7 +34,7 @@ Widget positions are stored under `widgetLayouts[theme][widgetId]`.
 ```json
 {
   "widgetLayouts": {
-    "consolidated": {
+    "default": {
       "w-race":  { "x": 20, "y": 20,  "visible": true },
       "w-stats": { "x": 20, "y": 60,  "visible": true },
       "w-gmeter":{ "x": 20, "y": 200, "visible": false }
