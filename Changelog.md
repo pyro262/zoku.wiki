@@ -8,6 +8,7 @@ See the full [CHANGELOG.md in the main repository](https://github.com/pyro262/zo
 
 | Version | Highlights |
 |---------|-----------|
+| [v0.3.2](https://github.com/pyro262/zoku/releases/tag/v0.3.2) | Fix overlay never showing / staying hidden after alt+tab; Start Menu uninstall shortcut |
 | [v0.3.1](https://github.com/pyro262/zoku/releases/tag/v0.3.1) | Fix overlay clamped to one monitor on multi-monitor setups |
 | [v0.3.0](https://github.com/pyro262/zoku/releases/tag/v0.3.0) | Fix preset coordinate space — widgets on wrong monitor |
 | [v0.2.9](https://github.com/pyro262/zoku/releases/tag/v0.2.9) | Fix wrong monitor on theme switch |
